@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "947207335545",
+    "project_id": "healthyfoodapp-f6050",
+    "storage_bucket": "healthyfoodapp-f6050.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:947207335545:android:4a90b08d032fda2d056ea8",
+        "android_client_info": {
+          "package_name": "com.example.my_new_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "947207335545-p7qpqu2e8mdocm1u6truu9n58c38al23.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC3nM1NLMmVQBkUChiqzuiTL60yx1HcoNs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "947207335545-p7qpqu2e8mdocm1u6truu9n58c38al23.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:947207335545:android:01b1c63e5f56c393056ea8",
+        "android_client_info": {
+          "package_name": "com.example.project"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "947207335545-p7qpqu2e8mdocm1u6truu9n58c38al23.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC3nM1NLMmVQBkUChiqzuiTL60yx1HcoNs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "947207335545-p7qpqu2e8mdocm1u6truu9n58c38al23.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
